@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playpen Sans", cursive;
+    font-optical-sizing: auto;
+    font-weight: 330;
+    font-style: normal;
+}
+
+:root {
+    --nav: black;
+    --text: white;
+    --left-bar: rgb(32, 30, 45);
+    --right-bar: rgb(211, 207, 232);
+}
+
+.preview {
+    width: 100%;
+    height: 100%;
+}
+
+.Parent {
+    width: 100vw;
+    height: 100dvh;
+    background-color: #fff;
+}
+
+nav h3 {
+    padding-top: 3px;
+    font-size: 15px;
+    margin-left: 15px;
+}
+
+nav {
+    position: sticky;
+    width: 100%;
+    height: 30px;
+    background-color: var(--nav);
+    color: var(--text);
+}
+
+.row {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    display: grid;
+    grid-template-columns: 25% auto;
+    grid-template-rows: 100%;
+}
+
+.row1 {
+    background-color: var(--left-bar);
+    display: flex;
+    flex-direction: column;
+}
+
+.row2 {
+    background-color: var(--right-bar);
+}
+
+p {
+    padding-right: 30px;
+    padding-left: 15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: clamp(6px, 2vw, 1px);
+    cursor: pointer;
+    border-left: 1px solid transparent;
+    white-space: nowrap;
+}
+
+p::before {
+    content: '📁 ';
+}
+
+p:active {
+    border-left: 1px solid white;
+}
+
+p:hover {
+    text-decoration: none;
+    color: var(--text);
+    background-color: color-mix(in oklab, var(--left-bar) 80%, var(--nav) 20%);
+    font-size: 6px;
+    border-left: 1px solid white;
+}
