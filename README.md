@@ -4,5 +4,5 @@ I will share my CSS designs, UI / UX.
 
 [ Stay tune with Me ❤️ ]
 
-- **Live Demo:** [Soumik's Projects](https://r-coder08.github.io/Soumik-s-Projects/)
+- **Check: 👉** [Live Preview](https://r-coder08.github.io/Soumik-s-Projects/)
 
